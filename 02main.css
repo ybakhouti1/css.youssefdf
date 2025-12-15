@@ -1,0 +1,88 @@
+/* =============================================================================
+   EXERCICI 10: Layout de Targetes amb Espaiats Controlats
+   ============================================================================= */
+
+/*
+OBJECTIU: Dominar l'espaiament amb margin i padding en layouts realistes
+CONCEPTES: Espaiat consistent, jerarquia visual, composició de pàgina
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f5f5;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333333;
+}
+
+/* Contenidor de pàgina - controla l'amplada màxima i centra */
+#pagina {
+  max-width: 900px;
+  margin: 1rem auto; /* Centra horitzontalment */
+  box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Capçalera */
+header {  background-color: #2c3e50;
+  padding: 2rem;
+}
+
+h1 {  text-align: center;
+  width: 700px;
+  background-color: #2c3e50;
+  padding: 20px;
+  margin-bottom: 1rem;
+  color : #eee;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Contingut principal */
+main {
+    padding: 1rem;
+}
+
+/* Secció de projectes */
+h2 { text-align: center;
+    margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+/* Targeta de projecte */
+.projecte { background-color: #ffffff;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-radius: 1rem;
+}
+
+h3 {  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+
+}
+
+/* Botó "Veure més" */
+.boto-veure { background-color: #3498db;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* Peu de pàgina */
+footer {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  text-align: center;
+  padding: 1rem;
+    border-top: 2px solid #34495e;
+
+}
+
+#boto-unic {  margin-top: 1rem;
+
+}

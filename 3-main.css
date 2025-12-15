@@ -1,0 +1,251 @@
+/* ============================================
+          RESET I ESTILS BASE
+ ============================================ */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.6;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* ============================================
+          CONTENIDOR GENERAL (ENGLOBA TOT)
+ ============================================ */
+.container-portfolio {
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 0 10px black;
+}
+
+/* ============================================
+          HEADER AMB IMATGE DE PERFIL
+============================================ */
+header {
+  text-align: center;
+  background-color: #edf4fc;
+  border-bottom: solid 6px #3498db;
+}
+
+/* Imatge de perfil */
+header img {
+  width: 125px;
+  border-radius: 50%;
+  margin: auto;
+  border: 3px solid #93c5fd; 
+}
+
+/* Nom principal */
+#nom-principal { text-align: center;
+}
+
+/* Subtítol professional */
+.rol-professional {text-align: center;
+  color: #3498db;
+  font-weight: bold;
+  font-size: 100%;
+}
+
+/* Descripció breu */
+header p {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  color: #475569;
+}
+
+
+/* ============================================
+          CONTINGUT PRINCIPAL (MAIN)
+============================================ */
+main {
+  padding: 2rem;
+  margin-bottom: auto;
+  margin-top: auto;
+}
+
+h2 {
+  margin-top: 20px;      
+  border-bottom: 1px solid #000; 
+  padding-bottom: 4px;
+}
+
+
+
+
+/* ============================================
+          SECCIONS GENERALS
+============================================ */
+section.seccio {
+}
+
+/* Títols de secció */
+section.seccio > h2 {
+}
+
+/* ============================================
+          SECCIÓ - SOBRE MI
+============================================ */
+section.sobre-mi p {
+}
+
+/* ============================================
+          HABILITATS
+============================================ */
+ul.habilitats-llista {
+    list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Selector de descendent - Items dins de la llista */
+  ul.habilitats-llista li {
+  padding: 14px 18px;
+  border-radius: 8px;
+  background: #e9f1fc;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Classes específiques per nivell */
+ul.habilitats-llista li.nivell-expert {
+    background: #c7e4fb;
+  border-left: 6px solid #4aa1e6;
+}
+
+ul.habilitats-llista li.nivell-expert strong {
+    color: #0b67b0;
+
+}
+
+.habilitats-llista li.nivell-intermig {
+    background: #d8ecff;
+  border-left: 6px solid #6cb7f1;
+}
+
+ul.habilitats-llista li.nivell-intermig strong {
+    color: #1c7ed4;
+
+}
+
+ul.habilitats-llista li.nivell-basic {
+  background: #eef6ff;
+  border-left: 6px solid #9bcaff;
+}
+
+ul.habilitats-llista li.nivell-basic strong {
+    color: #2b6cb0;
+
+}
+
+/* ============================================
+            PROJECTES
+============================================ */
+article.projecte {
+    border: solid 1px #93c5fd;
+    border-right: solid 5px #93c5fd;
+    border-bottom: solid 5px #93c5fd;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Selector fill directe - Títol de projecte */
+article.projecte h3 {
+  text-align: center;
+    font-size: 20px;
+}
+
+/* Imatges de projectes */
+article.projecte img {
+  width: 100%;
+    margin-bottom: 10px;
+}
+
+/* Selector d'atribut - Enllaços amb href */
+article.projecte a[href] {
+}
+
+/* Paràgrafs dins de projectes */
+article.projecte p {
+}
+
+article.projecte p strong {
+}
+
+/* ============================================
+          EXPERIÈNCIA I FORMACIÓ
+============================================ */
+div.experiencia-item {
+      border: solid 1px #93c5fd;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 8px;
+        border-right: solid 5px #93c5fd;
+    border-left: solid 5px #93c5fd;
+}
+
+/* Títols dels contenidors d'experiència */
+div.experiencia-item h3 {
+}
+
+/* Selector germà adjacent - Paràgraf després del títol */
+div.experiencia-item h3 + p {color:#2563eb
+}
+
+/* Elemenets em (dintre de l'element experiència) */
+div.experiencia-item em {
+}
+
+/* Selector germà general - Tots els paràgrafs després de l'empresa */
+div.empresa ~ p {
+}
+
+/* ============================================
+        CONTACTE
+============================================ */
+footer.contacte {
+        border: solid 1px #93c5fd;
+        border-top: solid 5px #93c5fd;
+    text-align: center;
+  background: #edf4fc;
+}
+
+footer.contacte h2 {
+    font-size: 22px;
+}
+
+footer.contacte > p { 
+  font-size: 14px;
+}
+
+/* Contenidor d'informació de contacte */
+footer.contacte .info-contacte {
+}
+
+/* Selector múltiple - Tots els enllaços i span de contacte */
+footer.contacte .info-contacte a,
+footer.contacte .info-contacte span {
+}
+
+footer.contacte .info-contacte span {
+}
+
+footer.contacte .info-contacte a[href] {
+}
+
+/* Selector d'atribut específic - Email */
+footer.contacte a[href^='mailto:'] { 
+    padding: 5px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px; }
+
+/* Selector d'atribut específic - Telèfon */
+footer.contacte a[href^='tel:'] {  border-radius: 20px; }
